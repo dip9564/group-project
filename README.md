@@ -59,12 +59,15 @@
 ├── data/
 │   ├── questions.txt                           # 36 technical MCQs across 6 CS domains
 │   └── scores.txt                              # Persistent RFC-4180 CSV score archive
-├── tests/
-│   └── quizengine/
-│       └── test/
-│           └── StandaloneTestSuite.java        # Independent core-Java test runner (40 cases)
+├── test/
+│   └── StandaloneTestSuite.java                # Independent core-Java test runner (40 cases)
 ├── docs/
+│   ├── PROJECT_REPORT.md                       # Academic project report (Markdown)
 │   ├── PROJECT_REPORT.docx                     # Formatted academic report (Word)
+│   ├── PROJECT_REPORT.pdf                      # Formatted academic report (PDF)
+│   ├── TECHNICAL_DOCUMENTATION.md              # Architecture & OOP concept map
+│   ├── TEST_REPORT.md                          # 40-case automated test & QA report
+│   └── USER_GUIDE.md                           # User & CLI reference guide
 ├── README.md
 └── .gitignore
 ```
@@ -92,7 +95,7 @@ javac --release 17 -Xlint:all -Werror -d out \
 
 # 2. Compile and run the independent 40-case core-Java test suite
 javac --release 17 -Xlint:all -Werror -cp out -d out-tests \
-  tests/quizengine/test/StandaloneTestSuite.java
+  test/StandaloneTestSuite.java
 java -cp out:out-tests quizengine.test.StandaloneTestSuite
 
 # 3. Run the application with default settings

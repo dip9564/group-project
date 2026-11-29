@@ -4,7 +4,7 @@
 **Course:** Object-Oriented Programming Lab (PCC-CS593) — Group 5  
 **Execution Date:** 2026-11-18  
 **JDK Verified:** Eclipse Temurin OpenJDK 25.0.4.1 LTS (compiled with `javac --release 17 -Xlint:all -Werror`)  
-**Test Framework:** Independent Core-Java Test Runner (`tests/quizengine/test/StandaloneTestSuite.java`) — Zero Maven, Zero JUnit, Zero External Libraries  
+**Test Framework:** Independent Core-Java Test Runner (`test/StandaloneTestSuite.java`) — Zero Maven, Zero JUnit, Zero External Libraries  
 **Build & Test Status:** **PASS — 40 executed, 40 passed, 0 failed**
 
 > **Isolation Guarantee:** All file I/O and integration tests execute inside isolated temporary directories (`Files.createTempDirectory`) that are deleted after each test case, keeping `data/scores.txt` untouched during test runs.

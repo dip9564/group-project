@@ -5,17 +5,17 @@ Submitted in partial fulfilment of the requirements for the course
 
 **Submitted by (GROUP 5):**
 1. **Dip Mondal** — Roll No.: `10200124063`
-2. **Samriddha Das** — Roll No.: `102001240**`
-3. **Dipanwita Mondal** — Roll No.: `102001240**`
-4. **Krishna Halder** — Roll No.: `102001240**`
-5. **Rejaul Mali** — Roll No.: `102001240**`
-6. **Protap Kumar Halder** — Roll No.: `102001240**`
+2. **Samriddha Das** — Roll No.: `10200124018`
+3. **Dipanwita Mondal** — Roll No.: `10200124064`
+4. **Krishna Halder** — Roll No.: `10200124067`
+5. **Rejaul Mali** — Roll No.: `10200124045`
+6. **Protap Kumar Halder** — Roll No.: `10200125079`
 
 **Under the guidance of:**  
-[Guide / Faculty Name]  
+Anup Kumar Biswas, Manju Biswas, Kuntal Bhowmick (Assistant Professors)  
 Department of Computer Science and Engineering  
 Kalyani Government Engineering College (KGEC)  
-Academic Session: [20__–__]
+Academic Session: 2026–27
 
 ---
 
@@ -98,11 +98,11 @@ Manual quiz administration and ad-hoc console scripts suffer from hardcoded ques
 | Sl. | Student Name | Roll No. | Primary Responsibilities |
 | :--- | :--- | :--- | :--- |
 | **1** | **Dip Mondal** | `10200124063` | System Architecture, Core QuizEngine, Multithreaded QuizTimer & QA Audit |
-| **2** | **Samriddha Das** | `102001240**` | Domain Models (AssessmentItem, Question String[4] Array, Participant, Score) |
-| **3** | **Dipanwita Mondal** | `102001240**` | Flat-File Storage (QuizDataStorage, FileManager, RFC-4180 CSV Archiving) |
-| **4** | **Krishna Halder** | `102001240**` | Leaderboard Ranking, Tie-Breaking & Command-Line Arguments (QuizConfig) |
-| **5** | **Rejaul Mali** | `102001240**` | CLI User Interface (ConsoleUI), InputValidator & QueuedLineReader |
-| **6** | **Protap Kumar Halder** | `102001240**` | Question Bank Curation (36 MCQs), StandaloneTestSuite (40 Cases) & Docs |
+| **2** | **Samriddha Das** | `10200124018` | Domain Models (AssessmentItem, Question String[4] Array, Participant, Score) |
+| **3** | **Dipanwita Mondal** | `10200124064` | Flat-File Storage (QuizDataStorage, FileManager, RFC-4180 CSV Archiving) |
+| **4** | **Krishna Halder** | `10200124067` | Leaderboard Ranking, Tie-Breaking & Command-Line Arguments (QuizConfig) |
+| **5** | **Rejaul Mali** | `10200124045` | CLI User Interface (ConsoleUI), InputValidator & QueuedLineReader |
+| **6** | **Protap Kumar Halder** | `10200125079` | Question Bank Curation (36 MCQs), StandaloneTestSuite (40 Cases) & Docs |
 
 ---
 
@@ -244,7 +244,7 @@ javac --release 17 -Xlint:all -Werror -d out \
   src/quizengine/exception/*.java src/quizengine/model/*.java \
   src/quizengine/storage/*.java src/quizengine/io/*.java \
   src/quizengine/engine/*.java src/quizengine/app/*.java
-javac --release 17 -cp out -d out-tests tests/quizengine/test/StandaloneTestSuite.java
+javac --release 17 -cp out -d out-tests test/StandaloneTestSuite.java
 java -cp out:out-tests quizengine.test.StandaloneTestSuite
 java -cp out quizengine.app.Main --questions 5 --time 180
 ```
@@ -274,11 +274,3 @@ Group 5 successfully delivered a pure core-Java SE CLI quiz competition engine f
 [7] B. Goetz, T. Peierls, J. Bloch, J. Bowbeer, D. Holmes, and D. Lea, Java Concurrency in Practice. Upper Saddle River, NJ, USA: Addison-Wesley Professional, 2006.
 
 [8] H. Schildt, Java: The Complete Reference, 12th ed. New York, NY, USA: McGraw-Hill Education, 2022.
-
----
-
-# SUBMISSION CHECKLIST & PLAGIARISM PLACEHOLDER
-
-- **Dip Mondal (`10200124063`)** is populated first everywhere; fill in the remaining five `102001240**` roll numbers.
-- Replace `[Guide / Faculty Name]`, `[Head of Department Name]`, and `[20__–__]`.
-- Obtain genuine signatures on Page `i` and attach the genuine plagiarism report certificate from the institution-approved checker.
